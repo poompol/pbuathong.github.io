@@ -120,6 +120,9 @@ redirect_from:
   <div class="talk-venue">
     <a href="https://neurips.cc/Conferences/2026">AI4Mat Workshop @ NeurIPS 2026</a>, Sydney, Australia
   </div>
+  <div class="talk-links">
+    <a href="https://drive.google.com/file/d/1b5RXk11iLWPMxpwldgwxm5vXJ3ZhvA0H/view?usp=sharing">🖼️ Poster</a>
+  </div>
 </div>
 
 <div class="talk-card">

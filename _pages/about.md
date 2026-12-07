@@ -593,6 +593,7 @@ Developed scalable Bayesian optimization of composite functions for image-based 
 
 <div class="home-links">
 <a href="https://arxiv.org/abs/2609.02126v2">🔬 SBOCF</a>
+<a href="https://drive.google.com/file/d/1b5RXk11iLWPMxpwldgwxm5vXJ3ZhvA0H/view?usp=sharing">🖼️ Poster</a>
 </div>
 
 </div>
@@ -633,6 +634,7 @@ Applied Bayesian optimization and machine learning to optimize protein formulati
 
 <div class="home-links">
 <a href="https://www.sciencedirect.com/science/article/pii/S0268005X25012561">🥛 Formulation Design</a>
+<a href="https://drive.google.com/file/d/19Fji7tUMNef3ShETxnwBYv8d8hetUHEn/view?usp=sharing">🖼️ Poster</a>
 </div>
 
 </div>
@@ -653,6 +655,7 @@ Developed Bayesian optimization methods that exploit internal objective-function
 
 <div class="home-links">
 <a href="https://proceedings.mlr.press/v235/buathong24a.html">🕸️ pKGFN</a>
+<a href="https://drive.google.com/file/d/1kZAo7vP_NG7Jtup0JOsjOvGO-OUTZFRW/view?usp=sharing">🖼️ Poster</a>
 </div>
 
 </div>
